@@ -6,3 +6,14 @@ PyPDF2
 python-docx
 nltk
 joblib
+
+# RAG Implementation
+langchain<0.4
+langchain-community<0.4
+langchain-text-splitters<0.4
+langchain-google-genai<3
+google-generativeai
+chromadb
+sentence-transformers
+python-dotenv
+pydantic

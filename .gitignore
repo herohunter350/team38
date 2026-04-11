@@ -1,0 +1,22 @@
+# Environment variables (Crucial for hiding API keys)
+.env
+.env.local
+.env.*
+
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Cache and Bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Models and Datasets
+models/
+data/resume_dataset.csv
+uploads/
+
+# OS generated files
+.DS_Store
